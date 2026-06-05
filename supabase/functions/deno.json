@@ -1,0 +1,7 @@
+{
+  "imports": {
+    "@shared/": "./_shared/",
+    "@std/assert": "jsr:@std/assert@^1.0.19",
+    "pg": "npm:pg@8.16.3"
+  }
+}

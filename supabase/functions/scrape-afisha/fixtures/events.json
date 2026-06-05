@@ -1,0 +1,549 @@
+[
+  {
+    "id": "100123",
+    "title": "Animal Jazz",
+    "url": "animal-jazz",
+    "type": "EVENT",
+    "state": "PUBLIC",
+    "rating": "0",
+    "dateCreated": "01.05.2026",
+    "urlSettings": { "short": "", "__typename": "UrlSettings" },
+    "media": {
+      "cover": "e944cd746a73ed1f1e363c3786708bb6.webp",
+      "banner": "",
+      "logo": "",
+      "seoImage": "",
+      "gallery": [
+        {
+          "url": "e944cd746a73ed1f1e363c3786708bb6.webp",
+          "type": "image",
+          "preview": "e944cd746a73ed1f1e363c3786708bb6.webp",
+          "__typename": "Gallery"
+        }
+      ],
+      "__typename": "Media"
+    },
+    "owner": {
+      "id": "8bc76396-cf8e-46ce-9a77-38e59d473a6b",
+      "login": "17evelina17",
+      "__typename": "Account"
+    },
+    "labels": null,
+    "places": null,
+    "salesSettings": [
+      {
+        "id": "10000120",
+        "state": "ACTIVE",
+        "type": "BASIC",
+        "__typename": "SalesSettings"
+      }
+    ],
+    "categories": [
+      {
+        "id": "a066f53b-5a1f-4062-ad36-6364f260a71e",
+        "url": "concerte",
+        "title": "Concerte",
+        "__typename": "Category"
+      },
+      {
+        "id": "33bd1fb7-0c3d-44d1-b0e1-3e34cf749f52",
+        "url": "afisha-recomanda",
+        "title": "Afisha Recomandă",
+        "__typename": "Category"
+      },
+      {
+        "id": "be1822bd-ae78-4acf-bcd3-5659911a770b",
+        "url": "top-10",
+        "title": "Top 10",
+        "__typename": "Category"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "100135",
+        "dates": [
+          {
+            "dates": [
+              {
+                "date": "2026-06-13T00:00:00Z",
+                "schedule": [
+                  { "time": "19:00 - 21:00", "__typename": "EventSchedule" }
+                ],
+                "__typename": "EventDate"
+              }
+            ],
+            "__typename": "PlaceDates"
+          }
+        ],
+        "place": {
+          "id": "10573",
+          "title": "Skal",
+          "contacts": { "city": "Chișinău", "__typename": "ContactInfo" },
+          "__typename": "Place"
+        },
+        "__typename": "Session"
+      }
+    ],
+    "source": null,
+    "additionalFields": [
+      {
+        "type": "CONTACT_INFO",
+        "value": "+373 22 896 499",
+        "link": "mailto:+373 22 896 499",
+        "__typename": "EventField"
+      },
+      {
+        "type": "PRICE_RANGE",
+        "value": "800 - 1400 MDL",
+        "link": "",
+        "__typename": "EventField"
+      }
+    ],
+    "__typename": "Event"
+  },
+  {
+    "id": "100157",
+    "title": "Luminair: Tribut Candlelight la Coldplay & Adele",
+    "url": "luminair-tribut-candlelight-la-coldplay-and-adele",
+    "type": "EVENT",
+    "state": "PUBLIC",
+    "rating": "0",
+    "dateCreated": "11.05.2026",
+    "urlSettings": { "short": "", "__typename": "UrlSettings" },
+    "media": {
+      "cover": "724030d8b4e31e89b625b7d1fedd5c94.webp",
+      "banner": "",
+      "logo": "",
+      "seoImage": "",
+      "gallery": [
+        {
+          "url": "724030d8b4e31e89b625b7d1fedd5c94.webp",
+          "type": "image",
+          "preview": "724030d8b4e31e89b625b7d1fedd5c94.webp",
+          "__typename": "Gallery"
+        }
+      ],
+      "__typename": "Media"
+    },
+    "owner": {
+      "id": "f434bab7-5146-4d78-bf14-59999e3d629c",
+      "login": "mylashka91",
+      "__typename": "Account"
+    },
+    "labels": [
+      {
+        "id": "111",
+        "name": "Anulat",
+        "icon": "https://i.simpalsmedia.com/icons/afisha-icons/48727390a047cc2cda18a11674e5cbc3.png",
+        "state": "PUBLIC",
+        "__typename": "Label"
+      }
+    ],
+    "places": null,
+    "salesSettings": [
+      {
+        "id": "10000148",
+        "state": "STOPPED",
+        "type": "BASIC",
+        "__typename": "SalesSettings"
+      }
+    ],
+    "categories": [
+      {
+        "id": "33bd1fb7-0c3d-44d1-b0e1-3e34cf749f52",
+        "url": "afisha-recomanda",
+        "title": "Afisha Recomandă",
+        "__typename": "Category"
+      },
+      {
+        "id": "a066f53b-5a1f-4062-ad36-6364f260a71e",
+        "url": "concerte",
+        "title": "Concerte",
+        "__typename": "Category"
+      },
+      {
+        "id": "be1822bd-ae78-4acf-bcd3-5659911a770b",
+        "url": "top-10",
+        "title": "Top 10",
+        "__typename": "Category"
+      },
+      {
+        "id": "902ab831-d70b-4d88-8480-aa7809671e9a",
+        "url": "other",
+        "title": "Diverse",
+        "__typename": "Category"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "100168",
+        "dates": [
+          {
+            "dates": [
+              {
+                "date": "2026-06-19T00:00:00Z",
+                "schedule": [
+                  { "time": "21:00", "__typename": "EventSchedule" }
+                ],
+                "__typename": "EventDate"
+              }
+            ],
+            "__typename": "PlaceDates"
+          }
+        ],
+        "place": {
+          "id": "100013",
+          "title": "Muntean's Home",
+          "contacts": { "city": "Hîrbovăț", "__typename": "ContactInfo" },
+          "__typename": "Place"
+        },
+        "__typename": "Session"
+      }
+    ],
+    "source": null,
+    "additionalFields": [
+      {
+        "type": "CONTACT_INFO",
+        "value": "+373 22 896 499",
+        "link": "mailto:+373 22 896 499",
+        "__typename": "EventField"
+      },
+      {
+        "type": "PRICE_RANGE",
+        "value": "600 - 800 MDL",
+        "link": "",
+        "__typename": "EventField"
+      }
+    ],
+    "__typename": "Event"
+  },
+  {
+    "id": "100255",
+    "title": "Eu sunt Edichka",
+    "url": "eu-sunt-edichka",
+    "type": "EVENT",
+    "state": "PUBLIC",
+    "rating": "0",
+    "dateCreated": "03.06.2026",
+    "urlSettings": { "short": "", "__typename": "UrlSettings" },
+    "media": {
+      "cover": "896ae64de9f0aa52fed70be673f1424b.webp",
+      "banner": "",
+      "logo": "",
+      "seoImage": "",
+      "gallery": [
+        {
+          "url": "896ae64de9f0aa52fed70be673f1424b.webp",
+          "type": "image",
+          "preview": "896ae64de9f0aa52fed70be673f1424b.webp",
+          "__typename": "Gallery"
+        }
+      ],
+      "__typename": "Media"
+    },
+    "owner": {
+      "id": "2d61b7ab-c3fa-43fd-a0a0-a38d2b34a153",
+      "login": "AlisaBunu",
+      "__typename": "Account"
+    },
+    "labels": null,
+    "places": null,
+    "salesSettings": [
+      {
+        "id": "10000241",
+        "state": "ACTIVE",
+        "type": "BASIC",
+        "__typename": "SalesSettings"
+      }
+    ],
+    "categories": [
+      {
+        "id": "33bd1fb7-0c3d-44d1-b0e1-3e34cf749f52",
+        "url": "afisha-recomanda",
+        "title": "Afisha Recomandă",
+        "__typename": "Category"
+      },
+      {
+        "id": "4bb5ee0e-618c-4870-84ce-a8fcbf587b4c",
+        "url": "teatru",
+        "title": "Teatru",
+        "__typename": "Category"
+      },
+      {
+        "id": "f2d7d0c2-2dff-445a-88b4-5347d32048ea",
+        "url": "evenimente-culturale",
+        "title": "Voucher Cultural",
+        "__typename": "Category"
+      },
+      {
+        "id": "2c5894b4-56d7-4db6-b7a8-3638a8d869e7",
+        "url": "performance",
+        "title": "Spectacole",
+        "__typename": "Category"
+      },
+      {
+        "id": "be1822bd-ae78-4acf-bcd3-5659911a770b",
+        "url": "top-10",
+        "title": "Top 10",
+        "__typename": "Category"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "100270",
+        "dates": [
+          {
+            "dates": [
+              {
+                "date": "2026-06-13T00:00:00Z",
+                "schedule": [
+                  { "time": "19:00", "__typename": "EventSchedule" }
+                ],
+                "__typename": "EventDate"
+              },
+              {
+                "date": "2026-06-14T00:00:00Z",
+                "schedule": [
+                  { "time": "19:00", "__typename": "EventSchedule" }
+                ],
+                "__typename": "EventDate"
+              }
+            ],
+            "__typename": "PlaceDates"
+          }
+        ],
+        "place": {
+          "id": "100023",
+          "title": "Feredeului 4/2",
+          "contacts": { "city": "Chișinău", "__typename": "ContactInfo" },
+          "__typename": "Place"
+        },
+        "__typename": "Session"
+      }
+    ],
+    "source": null,
+    "additionalFields": [
+      {
+        "type": "CONTACT_INFO",
+        "value": "+373 22 896 499",
+        "link": "mailto:+373 22 896 499",
+        "__typename": "EventField"
+      }
+    ],
+    "__typename": "Event"
+  },
+  {
+    "id": "100192",
+    "title": "AMEN 23.06.2026",
+    "url": "amen",
+    "type": "EVENT",
+    "state": "PUBLIC",
+    "rating": "0",
+    "dateCreated": "19.05.2026",
+    "urlSettings": { "short": "", "__typename": "UrlSettings" },
+    "media": {
+      "cover": "38243964605d9fb8a9610514f958ef34.webp",
+      "banner": "",
+      "logo": "",
+      "seoImage": "",
+      "gallery": [],
+      "__typename": "Media"
+    },
+    "owner": {
+      "id": "f434bab7-5146-4d78-bf14-59999e3d629c",
+      "login": "mylashka91",
+      "__typename": "Account"
+    },
+    "labels": null,
+    "places": null,
+    "salesSettings": [
+      {
+        "id": "10000186",
+        "state": "STOPPED",
+        "type": "BASIC",
+        "__typename": "SalesSettings"
+      }
+    ],
+    "categories": [
+      {
+        "id": "33bd1fb7-0c3d-44d1-b0e1-3e34cf749f52",
+        "url": "afisha-recomanda",
+        "title": "Afisha Recomandă",
+        "__typename": "Category"
+      },
+      {
+        "id": "4bb5ee0e-618c-4870-84ce-a8fcbf587b4c",
+        "url": "teatru",
+        "title": "Teatru",
+        "__typename": "Category"
+      },
+      {
+        "id": "2c5894b4-56d7-4db6-b7a8-3638a8d869e7",
+        "url": "performance",
+        "title": "Spectacole",
+        "__typename": "Category"
+      },
+      {
+        "id": "be1822bd-ae78-4acf-bcd3-5659911a770b",
+        "url": "top-10",
+        "title": "Top 10",
+        "__typename": "Category"
+      },
+      {
+        "id": "f2d7d0c2-2dff-445a-88b4-5347d32048ea",
+        "url": "evenimente-culturale",
+        "title": "Voucher Cultural",
+        "__typename": "Category"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "100208",
+        "dates": [
+          {
+            "dates": [
+              {
+                "date": "2026-06-23T00:00:00Z",
+                "schedule": [
+                  { "time": "18:00", "__typename": "EventSchedule" }
+                ],
+                "__typename": "EventDate"
+              }
+            ],
+            "__typename": "PlaceDates"
+          }
+        ],
+        "place": {
+          "id": "142",
+          "title": "Teatrul Geneza Art",
+          "contacts": { "city": "Chișinău", "__typename": "ContactInfo" },
+          "__typename": "Place"
+        },
+        "__typename": "Session"
+      }
+    ],
+    "source": null,
+    "additionalFields": [
+      {
+        "type": "CONTACT_INFO",
+        "value": "+373 22 896 499",
+        "link": "mailto:+373 22 896 499",
+        "__typename": "EventField"
+      },
+      {
+        "type": "PRICE_RANGE",
+        "value": "500 MDL",
+        "link": "",
+        "__typename": "EventField"
+      }
+    ],
+    "__typename": "Event"
+  },
+  {
+    "id": "100193",
+    "title": "AMEN 24.06.2026",
+    "url": "amen",
+    "type": "EVENT",
+    "state": "PUBLIC",
+    "rating": "0",
+    "dateCreated": "19.05.2026",
+    "urlSettings": { "short": "", "__typename": "UrlSettings" },
+    "media": {
+      "cover": "38243964605d9fb8a9610514f958ef34.webp",
+      "banner": "",
+      "logo": "",
+      "seoImage": "",
+      "gallery": [],
+      "__typename": "Media"
+    },
+    "owner": {
+      "id": "f434bab7-5146-4d78-bf14-59999e3d629c",
+      "login": "mylashka91",
+      "__typename": "Account"
+    },
+    "labels": null,
+    "places": null,
+    "salesSettings": [
+      {
+        "id": "10000187",
+        "state": "ACTIVE",
+        "type": "BASIC",
+        "__typename": "SalesSettings"
+      }
+    ],
+    "categories": [
+      {
+        "id": "33bd1fb7-0c3d-44d1-b0e1-3e34cf749f52",
+        "url": "afisha-recomanda",
+        "title": "Afisha Recomandă",
+        "__typename": "Category"
+      },
+      {
+        "id": "4bb5ee0e-618c-4870-84ce-a8fcbf587b4c",
+        "url": "teatru",
+        "title": "Teatru",
+        "__typename": "Category"
+      },
+      {
+        "id": "f2d7d0c2-2dff-445a-88b4-5347d32048ea",
+        "url": "evenimente-culturale",
+        "title": "Voucher Cultural",
+        "__typename": "Category"
+      },
+      {
+        "id": "2c5894b4-56d7-4db6-b7a8-3638a8d869e7",
+        "url": "performance",
+        "title": "Spectacole",
+        "__typename": "Category"
+      },
+      {
+        "id": "be1822bd-ae78-4acf-bcd3-5659911a770b",
+        "url": "top-10",
+        "title": "Top 10",
+        "__typename": "Category"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "100209",
+        "dates": [
+          {
+            "dates": [
+              {
+                "date": "2026-06-24T00:00:00Z",
+                "schedule": [
+                  { "time": "18:00", "__typename": "EventSchedule" }
+                ],
+                "__typename": "EventDate"
+              }
+            ],
+            "__typename": "PlaceDates"
+          }
+        ],
+        "place": {
+          "id": "142",
+          "title": "Teatrul Geneza Art",
+          "contacts": { "city": "Chișinău", "__typename": "ContactInfo" },
+          "__typename": "Place"
+        },
+        "__typename": "Session"
+      }
+    ],
+    "source": null,
+    "additionalFields": [
+      {
+        "type": "CONTACT_INFO",
+        "value": "+373 22 896 499",
+        "link": "mailto:+373 22 896 499",
+        "__typename": "EventField"
+      },
+      {
+        "type": "PRICE_RANGE",
+        "value": "500 MDL",
+        "link": "",
+        "__typename": "EventField"
+      }
+    ],
+    "__typename": "Event"
+  }
+]
